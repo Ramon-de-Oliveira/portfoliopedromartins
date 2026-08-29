@@ -1,0 +1,419 @@
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+   ======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #BF9081;
+    font-size: 1em;
+    
+}
+
+
+/* ========================================
+   ELEMENTOS DE TEXTO
+   ======================================== */
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+h1 {
+    color: #F2F2F0;
+    font-size: clamp(2em, 7vw, 3em);
+    text-align: center;
+    margin-bottom: 0.2em;
+}
+
+h2 {
+    color: #5A3D35;
+    font-size: clamp(1.6em, 5vw, 2.2em);
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+h3 {
+    color: #5A3D35;
+    font-size: 1.2em;
+}
+
+p {
+    color: #5A3D35;
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+a {
+    color: #F2F2F0;
+    font-size: 1em;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #F1E4D6;
+}
+
+
+/* ========================================
+   CABEÇALHO
+   ======================================== */
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 1.5em;
+    margin: 1em;
+
+    background-color: #5A3D35;
+    border-radius: 1.25em;
+
+    /*
+       Espaço reservado para o futuro grafismo.
+       Quando escolher a imagem, ela poderá ser
+       aplicada aqui ou através de um pseudo-elemento.
+    */
+}
+
+.cargo {
+    color: #F2F2F0;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.2em;
+}
+
+
+/* ========================================
+   NAVEGAÇÃO
+   ======================================== */
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7em;
+}
+
+nav a {
+    font-weight: 500;
+}
+
+
+/* ========================================
+   HERO
+   ======================================== */
+
+.hero-conteudo {
+    max-width: 700px;
+    text-align: center;
+
+}
+
+#hero h2 {
+    color: #5A3D35;
+    font-size: clamp(1.5em, 6vw, 3em);
+    line-height: 1.2;
+}
+
+#hero p {
+    color: #5A3D35;
+    max-width: 600px;
+    margin: 0 auto 1.5em;
+}
+
+#hero {
+    background-color: #F1E4D6;
+    border-radius: 1.25em
+}
+
+
+/* ========================================
+   BOTÕES
+   ======================================== */
+
+.botao {
+    display: inline-block;
+
+    padding: 0.8em 1.5em;
+
+    background-color: #5A3D35;
+    color: #F2F2F0;
+
+    border-radius: 0.5em;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #F1E4D6;
+    color: #5A3D35;
+}
+
+
+/* ========================================
+   SEÇÕES
+   ======================================== */
+
+#servicos,
+#parcerias,
+#contato {
+    padding: 3em 1.5em;
+    margin: 1em;
+
+    background-color: #F1E4D6;
+
+    border-radius: 1.25em;
+}
+
+
+/* ========================================
+   SOBRE
+   ======================================== */
+
+.sobre-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 2em;
+
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.foto-personal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 1em;
+}
+
+.foto-personal img {
+    width: min(80vw, 20em);
+    aspect-ratio: 1;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 0.3em solid #5A3D35;
+}
+
+#btn-descricao {
+    padding: 0.8em 1.4em;
+
+    background-color: #F2F2F0;
+    color: #5A3D35;
+
+    border: none;
+    border-radius: 0.5em;
+
+    font-family: inherit;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#btn-descricao:hover {
+    background-color: #BF9081;
+}
+
+
+
+/* ========================================
+   DESCRIÇÃO
+   ======================================== */
+
+.descricao {
+    display: none;
+
+    max-width: 600px;
+    text-align: center;
+}
+
+.descricao.visivel {
+    display: block;
+}
+
+
+/* ========================================
+   SERVIÇOS
+   ======================================== */
+
+.servicos-container {
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 1.5em;
+
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.servico {
+    padding: 1.5em;
+
+    background-color: #BF9081;
+
+    border-radius: 1em;
+
+    text-align: center;
+
+    transition: transform 0.3s;
+}
+
+.servico:hover {
+    transform: translateY(-0.3em);
+}
+
+
+/* ========================================
+   PARCERIAS
+   ======================================== */
+
+.parcerias-container {
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 1.5em;
+
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.parceria {
+    padding: 1.5em;
+
+    background-color: #BF9081;
+
+    border-radius: 1em;
+
+    text-align: center;
+}
+
+
+/* ========================================
+   CONTATO
+   ======================================== */
+
+.contato-info {
+    max-width: 600px;
+    margin: 0 auto;
+
+    padding: 1.5em;
+
+    background-color: #BF9081;
+
+    border-radius: 1em;
+}
+
+.contato-info p {
+    margin-bottom: 0.7em;
+}
+
+
+/* ========================================
+   RODAPÉ
+   ======================================== */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 2em 1em;
+    margin: 1em;
+
+    background-color: #5A3D35;
+
+    border-radius: 1.25em;
+}
+
+footer p {
+    color: #F2F2F0;
+    text-align: center;
+}
+
+
+/* ========================================
+   TABLET
+   ======================================== */
+
+@media (min-width: 600px) {
+
+    nav {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .sobre-conteudo {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .descricao {
+        text-align: left;
+    }
+
+}
+
+
+/* ========================================
+   DESKTOP
+   ======================================== */
+
+@media (min-width: 900px) {
+
+    header {
+        margin: 1.5em 3em;
+        padding: 2em;
+    }
+
+    #hero {
+        margin: 1.5em 3em;
+        min-height: 75vh;
+    }
+
+    #sobre,
+    #servicos,
+    #parcerias,
+    #contato {
+        margin: 1.5em 3em;
+        padding: 4em 3em;
+    }
+
+    .servicos-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .parcerias-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer {
+        margin: 1.5em 3em;
+    }
+
+}
